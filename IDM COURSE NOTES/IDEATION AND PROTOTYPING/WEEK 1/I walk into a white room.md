@@ -26,3 +26,6 @@ to prepare to be creative.
 - Tharp describes her daily life as a transaction between the **external world and internal world**.
 - Everything is relevant. Everything is usable. Everything feeds into creativity.
 	- You have to be prepared enough to **notice, retain, and use** that material.
+
+
+therefore save yourself from these general themes and seek those which your own everyday life offers you... there is not povert and no poor indfferent place
