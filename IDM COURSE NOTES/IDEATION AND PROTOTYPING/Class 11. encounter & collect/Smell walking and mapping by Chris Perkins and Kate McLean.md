@@ -1,0 +1,6 @@
+- Smells also have a strong cultural resonance.
+- The perception of smells powerfully evokes memories of experiences and emotions associated with events.
+- that smell mapping becomes a performance that changes depending on the stage of mapping.
+- Barcelona was characterised by smells relating to food and nature, whereas London was represented predominantly by smells relating to traffic emissions and waste.
+- It is now widely accepted that smell walking offers an active, researcher led, embodied methodology with the capacity to attend to more than vision and more than representation
+- 
