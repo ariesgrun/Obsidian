@@ -15,4 +15,13 @@ science - theorizing, prototyping, testing, and analyzing.
 
 design practices a more deliberately evaluative form of iteration. - approaches iteration as a valuable tool for thinking by making:
 
-The Six Components of Iterative Practice
+**MY old job was a combination of both iterative and waterful workflows**
+
+iterative - learn form failure
+
+intention - cyclical process - outcome - evaulation (all occurrs within a context and by people)
+
+conceptual forestight - knowledge built up through experience ahtat allows practicitoners to predict the implications of decisions and actions
+
+
+
